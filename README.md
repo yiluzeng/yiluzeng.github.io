@@ -1,1 +1,1 @@
-Personal Website
+Species I've Spotted — a small static site, plain HTML and CSS only, no build step and no external dependencies, made to be served as-is by GitHub Pages. The home page lists expeditions; each trip gets its own page (starting with Hawaiʻi, Big Island, Nov 25–Dec 5, 2026) with every species seen — common and scientific name, date, place, photo, and a short note. Photos are in `assets/`; photos labelled "reference photo" are not mine and are credited. To add a trip, copy `hawaii-2026.html` as a starting point and add a card for it on `index.html`.
